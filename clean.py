@@ -48,7 +48,9 @@ def main():
         # Step 4: Save the cleaned data
         merged_df.to_csv(args.output, index=False)
         print(f"Success! Cleaned data saved to: {args.output}")
-
+        # Task 3: Print the shape of the output file
+        print(f"\nOutput file created successfully!")
+        print(f"Shape of cleaned data: {merged_df.shape[0]} rows, {merged_df.shape[1]} columns")
 
     except FileNotFoundError as e:
         print(f"Error: File not found. {e}")
